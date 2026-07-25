@@ -1,3 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.db
+.env
+venv/
+
+# Node
+**/node_modules/
+
+# Build
+dist/
+build/
+
+# Generated files
+*.pdf
+*.xlsx
 # Logs
 logs
 *.log
@@ -22,3 +39,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Python
+__pycache__/
+*.pyc
+*.db
+.env
+venv/
+
+# Node
+**/node_modules/
+
+# Build
+dist/
+build/
+
+# Generated files
+*.pdf
+*.xlsx
