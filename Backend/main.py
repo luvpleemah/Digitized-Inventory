@@ -101,6 +101,10 @@ def catalog(db: Session = Depends(get_db), t: str = Depends(oauth2_scheme)):
         return db.query(Product).filter(Product.stock <= Product.reorder_point).all()
     return db.query(Product).all()
 
+@app.get("/")
+def root():
+    return {"message": "Digitized Inventory API is running!"}
+
 @app.patch("/inventory/{sku}")
 async def adjust(sku: str, change: int, bg: BackgroundTasks, db: Session = Depends(get_db), t: str = Depends(oauth2_scheme)):
     pay = jwt.decode(t, SECRET_KEY, [ALGORITHM])
