@@ -5,7 +5,7 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContaine
 import { Shield, Package, History, LogOut, Plus, Minus, X, Database, TrendingUp, Trash2, FileSpreadsheet, FileText } from 'lucide-react';
 import { jwtDecode } from "jwt-decode";
 
-const API = "http://127.0.0.1:8000";
+const API = "https://digitized-inventory.onrender.com";
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem('token'));
