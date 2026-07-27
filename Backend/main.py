@@ -12,11 +12,10 @@ from reportlab.lib.pagesizes import letter
 from reportlab.pdfgen import canvas
 
 # --- CONFIGURATION ---
-SMTP_EMAIL = "adepegbaharleemat@gmail.com" 
-SMTP_PASSWORD = "amkn gmnf onxu bswa" 
-SECRET_KEY = "HALIMAT_SECURE_ENTERPRISE_2026"
+SMTP_EMAIL = os.getenv("adepegbaharleemat@gmail.com")
+SMTP_PASSWORD = os.getenv("amkn gmnf onxu bswa")
+SECRET_KEY = os.getenv("HALIMAT_SECURE_ENTERPRISE_2026")
 ALGORITHM = "HS256"
-
 engine = create_engine("sqlite:///./digitized_inventory.db", connect_args={"check_same_thread": False})
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 Base = declarative_base()
